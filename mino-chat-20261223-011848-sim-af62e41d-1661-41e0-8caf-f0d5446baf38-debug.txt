@@ -1,0 +1,381 @@
+You: หวัดดีครับ - 01:16:43
+
+AIChatbot: สวัสดีค่ะ! มีอะไรให้ลูน่าช่วยเหลือหรือสอบถามเกี่ยวกับสินค้า โปรโมชัน หรือคำสั่งซื้อไหมคะ? 😊 - 01:16:48
+
+You: สอบถามน้ำแร่ - 01:17:10
+
+AIChatbot: ได้ค่ะ! คุณสนใจน้ำแร่ชนิดไหน หรือมีคำถามเกี่ยวกับน้ำแร่ประเภทใดบ้างคะ? เช่น ขนาด ราคา หรือรายละเอียดอื่น ๆ ค่ะ? - 01:17:17
+
+You: มีน้ำแร่อันไหนน่าสนใจบ้าง - 01:17:33
+
+AIChatbot: มีน้ำแร่ที่น่าสนใจอยู่สองชนิดค่ะ:
+
+1. **มองต์ เฟลอ น้ำดื่มน้ำแร่ธรรมชาติ 1.5 ล. แพ็ค 6**
+   - **ขนาด:** 1.5 ลิตร x 6 ขวด
+   - **ราคา:** 138.00 บาท
+   - **จุดเด่น:** มีแร่ธาตุ 8 ชนิด ได้แก่ แคลเซียม แมกนีเซียม โพแทสเซียม และอื่น ๆ
+
+2. **ออร่า น้ำแร่ธรรมชาติ 330 มล. แพ็ค 15**
+   - **ขนาด:** 330 มล. x 15 ขวด
+   - **ราคา:** 117.00 บาท
+   - **จุดเด่น:** น้ำแร่ธรรมชาติ 100% จากอำเภอแม่ริม จังหวัดเชียงใหม่
+
+หากต้องการข้อมูลเพิ่มเติมเกี่ยวกับสินค้าหรือวิธีการสั่งซื้อ สามารถสอบถามได้เลยค่ะ! 😊 - 01:17:38
+
+You: ออร่า ดีไหม - 01:17:54
+
+AIChatbot: **ออร่า น้ำแร่ธรรมชาติ 330 มล.** เป็นน้ำแร่ที่มีจุดเด่นดังนี้ค่ะ:
+
+- **คุณภาพ:** เป็นน้ำแร่ธรรมชาติ 100% จากแหล่งน้ำพุเย็นในอำเภอแม่ริม จังหวัดเชียงใหม่
+- **ขนาด:** บรรจุในขวดขนาด 330 มล. จำนวน 15 ขวดต่อแพ็ค
+- **การเก็บรักษา:** ควรเก็บในที่แห้งและเย็น หลีกเลี่ยงแสงแดด
+
+น้ำแร่ธรรมชาติช่วยให้ร่างกายได้รับแร่ธาตุที่จำเป็นและช่วยในการให้ความชุ่มชื้นค่ะ หากคุณชอบน้ำแร่ที่มีแหล่งกำเนิดจากธรรมชาติ ออร่าก็น่าจะเป็นตัวเลือกที่ดีค่ะ
+
+หากต้องการข้อมูลเพิ่มเติมหรือต้องการสั่งซื้อ สามารถแจ้งได้เลยนะคะ! 😊 - 01:17:59
+
+You: เอามา 3 แพ็ค - 01:18:14
+
+AIChatbot: หมายถึงสินค้ารายการไหนคะ รบกวนระบุชื่อสินค้าหรือลำดับรายการที่ต้องการค่ะ - 01:18:16
+
+You: น้ำออร่า - 01:18:31
+
+AIChatbot: ขอบคุณค่ะ! สำหรับการสั่งซื้อ **ออร่า น้ำแร่ธรรมชาติ 330 มล. แพ็ค 15** จำนวน 3 แพ็ค
+
+กรุณารอสักครู่เพื่อให้เจ้าหน้าที่ตรวจสอบความพร้อมจำหน่ายให้ค่ะ หากต้องการติดต่อเจ้าหน้าที่เพิ่มเติม สามารถแจ้งได้เลยนะคะ! 😊 - 01:18:34
+
+Debug
+{
+  "conversationId": "sim-af62e41d-1661-41e0-8caf-f0d5446baf38",
+  "messages": [
+    {
+      "messageId": "36648157-c067-40d4-a8e2-d5efbabfb553",
+      "timestamp": "2026-12-22T18:16:43.129Z",
+      "model": "unavailable",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "unavailable",
+      "retrievedProductsAndCandidateScores": "unavailable",
+      "extractedProducts": "unavailable",
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": "unavailable",
+      "usage": "unavailable",
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "7101021e-1148-4cb6-909b-c5ce0e546b3e",
+      "timestamp": "2026-12-22T18:16:48.933Z",
+      "model": "gpt-4o-mini",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "หวัดดีครับ",
+      "retrievedProductsAndCandidateScores": [],
+      "extractedProducts": [],
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": 5572,
+      "usage": {
+        "inputTokens": 4125,
+        "outputTokens": 37,
+        "cachedInputTokens": 0
+      },
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "bbe09807-d771-48c0-be34-f49f79a98b50",
+      "timestamp": "2026-12-22T18:17:10.352Z",
+      "model": "unavailable",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "unavailable",
+      "retrievedProductsAndCandidateScores": "unavailable",
+      "extractedProducts": "unavailable",
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": "unavailable",
+      "usage": "unavailable",
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "edcf8fd7-af14-4e27-b591-d67b827474bb",
+      "timestamp": "2026-12-22T18:17:17.090Z",
+      "model": "gpt-4o-mini",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "สอบถามน้ำแร่",
+      "retrievedProductsAndCandidateScores": [],
+      "extractedProducts": [],
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": 6529,
+      "usage": {
+        "inputTokens": 2642,
+        "outputTokens": 42,
+        "cachedInputTokens": 0
+      },
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "57f98570-7d77-44f3-81af-a01f65ae1f21",
+      "timestamp": "2026-12-22T18:17:33.668Z",
+      "model": "unavailable",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "unavailable",
+      "retrievedProductsAndCandidateScores": "unavailable",
+      "extractedProducts": "unavailable",
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": "unavailable",
+      "usage": "unavailable",
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "299493e2-9fc5-4f66-85e6-5323ba9e0402",
+      "timestamp": "2026-12-22T18:17:38.531Z",
+      "model": "gpt-4o-mini",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "มีน้ำแร่อันไหนน่าสนใจบ้าง",
+      "retrievedProductsAndCandidateScores": [],
+      "extractedProducts": [],
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": 4529,
+      "usage": {
+        "inputTokens": 3661,
+        "outputTokens": 220,
+        "cachedInputTokens": 0
+      },
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "7885272c-5db2-4b99-adca-463660e0037b",
+      "timestamp": "2026-12-22T18:17:54.281Z",
+      "model": "unavailable",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "unavailable",
+      "retrievedProductsAndCandidateScores": "unavailable",
+      "extractedProducts": "unavailable",
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": "unavailable",
+      "usage": "unavailable",
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "cb58be12-058c-4b83-8837-c65c5bbac97c",
+      "timestamp": "2026-12-22T18:17:59.129Z",
+      "model": "gpt-4o-mini",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "ออร่า ดีไหม",
+      "retrievedProductsAndCandidateScores": [],
+      "extractedProducts": [],
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": 4629,
+      "usage": {
+        "inputTokens": 4498,
+        "outputTokens": 211,
+        "cachedInputTokens": 0
+      },
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "14b53a6a-0ae4-496f-baaf-5715446cc662",
+      "timestamp": "2026-12-22T18:18:14.962Z",
+      "model": "unavailable",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "unavailable",
+      "retrievedProductsAndCandidateScores": "unavailable",
+      "extractedProducts": "unavailable",
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": "unavailable",
+      "usage": "unavailable",
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "dab9b69c-8635-4c2d-a758-24f75f03a39f",
+      "timestamp": "2026-12-22T18:18:16.292Z",
+      "model": "gpt-4o-mini",
+      "detectedIntent": "ORDER_CREATE",
+      "conversationMode": "unavailable",
+      "activeProductContext": [],
+      "productSearchQuery": "เอามา 3 แพ็ค",
+      "retrievedProductsAndCandidateScores": [
+        {
+          "decision": "UNMATCHED",
+          "ambiguityReason": null,
+          "candidates": []
+        }
+      ],
+      "extractedProducts": [
+        {
+          "normalizedProductName": "เอามา",
+          "quantity": 3,
+          "quantitySpecified": true,
+          "packageSize": null,
+          "packageSizeUnit": null,
+          "brand": null,
+          "dietaryAttributes": [],
+          "ambiguityIndicators": []
+        }
+      ],
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": [],
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": [],
+      "simulatorPersistence": "ISOLATED_SNAPSHOT",
+      "internalErrorCode": "unavailable",
+      "latencyMs": 1158,
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedInputTokens": 0
+      },
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "ba09eb53-4aef-4edf-b5ec-6debdd73dc47",
+      "timestamp": "2026-12-22T18:18:31.397Z",
+      "model": "unavailable",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "unavailable",
+      "retrievedProductsAndCandidateScores": "unavailable",
+      "extractedProducts": "unavailable",
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": "unavailable",
+      "usage": "unavailable",
+      "fallbackReason": "unavailable"
+    },
+    {
+      "messageId": "605e69cf-fc1d-4e7e-96c7-d95ab36ec87e",
+      "timestamp": "2026-12-22T18:18:34.571Z",
+      "model": "gpt-4o-mini",
+      "detectedIntent": "unavailable",
+      "conversationMode": "unavailable",
+      "activeProductContext": "unavailable",
+      "productSearchQuery": "น้ำออร่า",
+      "retrievedProductsAndCandidateScores": [],
+      "extractedProducts": [],
+      "orderDraftId": "unavailable",
+      "orderRevision": "unavailable",
+      "orderWorkflowResult": "unavailable",
+      "resolvedItems": "unavailable",
+      "orderStateBefore": "unavailable",
+      "orderStateAfter": "unavailable",
+      "authoritativePricing": "unavailable",
+      "orderOperations": "unavailable",
+      "simulatorPersistence": "unavailable",
+      "internalErrorCode": "unavailable",
+      "latencyMs": 2864,
+      "usage": {
+        "inputTokens": 4808,
+        "outputTokens": 78,
+        "cachedInputTokens": 0
+      },
+      "fallbackReason": "unavailable"
+    }
+  ]
+}
